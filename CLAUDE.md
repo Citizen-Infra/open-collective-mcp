@@ -57,6 +57,8 @@ These were discovered via introspection and may bite you when adding/modifying t
 
 Railway (Nixpacks, auto-deploy from GitHub `master`). Domain: `open-collective-mcp-production.up.railway.app`. Repo: `Citizen-Infra/open-collective-mcp`. Railway template: `https://railway.com/deploy/open-collective-mcp`.
 
+The hosted service's build, start, restart, and deploy watch settings are managed in [`.railway/railway.ts`](.railway/railway.ts). Nixpacks selects Node.js from `package.json` (`>=22`).
+
 Env vars: `OPEN_COLLECTIVE_TOKEN`, `API_KEY`, `PORT` (set by Railway).
 
 Health check: `GET /health` → `{"status":"ok"}`
